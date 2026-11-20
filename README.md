@@ -32,7 +32,7 @@ Former **Financial Engineer & AI Developer intern at Aurora Investment Solutions
 | [Alibaba Multi-Factor Regression](https://github.com/maxenceherve/alibaba-multifactor-regression) | Econometric analysis of BABA stock returns against the S&P 500, Hang Seng Index and USD/CNY | R |
 | [Credit Score Classification](https://github.com/maxenceherve/credit-score-classification) | Team project classifying bank customers into credit-score brackets, comparing Logistic Regression and KNN | Python, scikit-learn |
 | [The Resilience Project](https://github.com/CastorsJuniorsTM/The_Resilience_Project) | Team project: community management system for a mutual-assistance network, with UML and logical models, a PostgreSQL schema and a Python interface | PostgreSQL, Python |
-| *Structured Products Pricer* (coming soon) | Black-Scholes & Monte Carlo pricing engine for structured notes, with per-asset Greeks and Taylor P&L attribution | Python |
+| [Structured Products Pricer](https://github.com/maxenceherve/structured-products-pricer) | Black-Scholes & Monte Carlo pricing engine for structured notes, with Greeks and Taylor P&L attribution | Python |
 
 ### Tech stack
 
