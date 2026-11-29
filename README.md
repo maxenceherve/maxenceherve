@@ -13,14 +13,12 @@
 
 <p><img src="https://img.shields.io/badge/Email-475569?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgNmw5IDcgOS03Ii8%2BPC9zdmc%2B" alt="Email"></p>
 
-<table><tr><td>
-<h2>
+<table><tr><td width="320">
 
 ```text
 maxence.herve@edhec.com
 ```
 
-</h2>
 </td></tr></table>
 
 </div>
